@@ -8,7 +8,12 @@ WORKDIR /app
 COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 
-COPY main.py .
+RUN groupadd --gid 10001 api \
+    && useradd --uid 10001 --gid api --shell /usr/sbin/nologin --no-create-home api
+
+COPY --chown=api:api main.py .
+
+USER api
 
 EXPOSE 8000
 
