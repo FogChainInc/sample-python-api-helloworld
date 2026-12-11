@@ -1,10 +1,10 @@
-<!-- Deploy360 Compliance Check · https://github.com/FogChainInc/sample-python-api-helloworld @ main · 2026-12-07T20:43:13.377Z -->
+<!-- Deploy360 Compliance Check · https://github.com/FogChainInc/sample-python-api-helloworld @ main · 2026-12-11T20:58:42.395Z -->
 
 # Deploy360 Compliance Check
 
 - Repository: https://github.com/FogChainInc/sample-python-api-helloworld
 - Branch: main
-- Scan: #127 (scan_codebase) at 2026-12-07T20:42:58
+- Scan: #134 (scan_codebase) at 2026-12-11T20:58:36
 - Findings: 2 (2 shown inline in the Problems panel)
 
 ## SSDF (NIST SP 800-218) evidence
